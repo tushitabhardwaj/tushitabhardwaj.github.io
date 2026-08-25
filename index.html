@@ -1,0 +1,1293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tushita Bhardwaj | Java & AI Developer</title>
+
+    <meta
+      name="description"
+      content="Portfolio of Tushita Bhardwaj, a final-year Computer Science Engineering student specialising in AI and Machine Learning, Java development and intelligent software solutions."
+    />
+
+    <meta
+      name="keywords"
+      content="Tushita Bhardwaj, Java Developer, AI ML Student, Software Developer, Android Developer, Portfolio"
+    />
+
+    <meta name="author" content="Tushita Bhardwaj" />
+    <meta name="theme-color" content="#080603" />
+
+    <meta
+      property="og:title"
+      content="Tushita Bhardwaj | Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Java Developer and AI & ML student building intelligent digital experiences."
+    />
+    <meta property="og:type" content="website" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+        <rect width='100' height='100' rx='20' fill='%23090704'/>
+        <text x='50' y='66'
+              text-anchor='middle'
+              font-size='45'
+              font-weight='bold'
+              font-family='Georgia'
+              fill='%23e7b94f'>TB</text>
+    </svg>"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/education.css" />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/experience.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/voice-intro.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/section-transitions.css" />
+    <link rel="stylesheet" href="css/cinematic-journey.css" />
+    <link rel="stylesheet" href="css/dynamic-responsive.css" />
+    <link rel="stylesheet" href="css/section-rail.css" />
+    <link rel="stylesheet" href="css/command-menu.css" />
+    <link rel="stylesheet" href="css/performance.css" />
+  </head>
+
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <!-- ================= VOICE INTRODUCTION ================= -->
+
+    <!-- ================= VOICE INTRODUCTION ================= -->
+
+    <div
+      class="voice-intro"
+      id="voice-intro"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="voice-intro-title"
+    >
+      <div class="voice-card">
+        <button
+          class="voice-close"
+          id="voice-close"
+          type="button"
+          aria-label="Close introduction"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="voice-icon">
+          <i class="fa-solid fa-wave-square"></i>
+
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <span class="voice-label"> A Quick Introduction </span>
+
+        <h2 id="voice-intro-title">
+          Before you explore,
+
+          <span>meet Tushita.</span>
+        </h2>
+
+        <p>
+          Listen to a short introduction or continue directly to the portfolio.
+        </p>
+
+        <div class="voice-buttons">
+          <button
+            class="play-introduction"
+            id="play-introduction"
+            type="button"
+          >
+            <i class="fa-solid fa-play"></i>
+            Play My Introduction
+          </button>
+
+          <button
+            class="skip-introduction"
+            id="skip-introduction"
+            type="button"
+          >
+            Explore Without Audio
+          </button>
+        </div>
+
+        <div class="audio-progress">
+          <span id="audio-progress-bar"></span>
+        </div>
+
+        <audio id="introduction-audio" preload="auto">
+          <source src="assests/audio/introduction.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+      <nav class="navbar">
+        <a href="#home" class="logo"> TB<span>.</span> </a>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="connect-link"> Let’s Connect </a>
+        <button
+          class="mobile-menu-button"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+    <nav class="section-rail" aria-label="Section navigation">
+      <a
+        href="#home"
+        class="rail-link active"
+        data-label="Home"
+        aria-label="Home"
+      ></a>
+
+      <a
+        href="#about"
+        class="rail-link"
+        data-label="About"
+        aria-label="About"
+      ></a>
+
+      <a
+        href="#education"
+        class="rail-link"
+        data-label="Education"
+        aria-label="Education"
+      ></a>
+
+      <a
+        href="#skills"
+        class="rail-link"
+        data-label="Skills"
+        aria-label="Skills"
+      ></a>
+
+      <a
+        href="#experience"
+        class="rail-link"
+        data-label="Experience"
+        aria-label="Experience"
+      ></a>
+
+      <a
+        href="#projects"
+        class="rail-link"
+        data-label="Projects"
+        aria-label="Projects"
+      ></a>
+
+      <a
+        href="#contact"
+        class="rail-link"
+        data-label="Contact"
+        aria-label="Contact"
+      ></a>
+    </nav>
+    <button class="command-trigger" id="command-trigger" type="button">
+      <i class="fa-solid fa-terminal"></i>
+      Quick Access
+      <span>Ctrl K</span>
+    </button>
+
+    <div class="command-menu" id="command-menu">
+      <div class="command-panel">
+        <div class="command-header">
+          <div>
+            <i class="fa-solid fa-terminal"></i>
+            Navigate Portfolio
+          </div>
+
+          <button id="command-close" type="button" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="command-options">
+          <a href="#home"><span>01</span> Home</a>
+          <a href="#about"><span>02</span> About Me</a>
+          <a href="#education"><span>03</span> Education</a>
+          <a href="#skills"><span>04</span> Technical Skills</a>
+          <a href="#experience"><span>05</span> Experience</a>
+          <a href="#projects"><span>06</span> Selected Projects</a>
+          <a href="#contact"><span>07</span> Contact Me</a>
+        </div>
+
+        <p class="command-hint">Press <strong>Esc</strong> to close</p>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero section next step mein yahan आएगा -->
+
+      <section class="hero" id="home">
+        <div class="hero-light hero-light-one"></div>
+        <div class="hero-light hero-light-two"></div>
+
+        <div class="hero-content">
+          <p class="hero-introduction">Hello, I’m Tushita Bhardwaj</p>
+
+          <h1 class="hero-heading">
+            I build
+            <span>intelligent</span>
+            digital experiences.
+          </h1>
+
+          <div class="hero-role">
+            <span class="role-line"></span>
+
+            <p>Java Developer • AI & ML Student</p>
+          </div>
+
+          <p class="hero-description">
+            Computer Science Engineering student specialising in Artificial
+            Intelligence and Machine Learning. Passionate about Java
+            development, Android applications and intelligent software
+            solutions.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="primary-button">
+              Explore My Work
+              <span>↗</span>
+            </a>
+
+            <a href="#about" class="secondary-button">
+              More About Me
+              <span>↓</span>
+            </a>
+          </div>
+
+          <div class="hero-details">
+            <div class="hero-detail">
+              <strong>2027</strong>
+              <span>Graduating</span>
+            </div>
+
+            <div class="hero-detail">
+              <strong>Java + AI</strong>
+              <span>Core Direction</span>
+            </div>
+
+            <div class="hero-detail">
+              <strong>Final Year</strong>
+              <span>CSE — AI & ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-ring ring-one"></div>
+          <div class="visual-ring ring-two"></div>
+
+          <div class="technology-orbit">
+            <span class="technology-tag tag-java"> Java </span>
+
+            <span class="technology-tag tag-ai"> AI & ML </span>
+
+            <span class="technology-tag tag-android"> Android </span>
+
+            <span class="technology-tag tag-python"> Python </span>
+
+            <span class="technology-tag tag-oop"> OOP & DSA </span>
+          </div>
+
+          <div class="profile-frame">
+            <img src="assests\profile.jpg.jpeg" alt="Tushita Bhardwaj" />
+
+            <div class="profile-overlay"></div>
+          </div>
+
+          <p class="scroll-indicator">
+            Scroll to explore
+            <span>↓</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT SECTION ================= -->
+
+      <section class="about" id="about">
+        <div class="about-cinematic-stage">
+          <div class="about-portrait-column">
+            <div class="about-orbit about-orbit-one"></div>
+            <div class="about-orbit about-orbit-two"></div>
+            <figure class="about-portrait-frame">
+              <img src="assests/about-photo.jpeg" alt="Tushita Bhardwaj" />
+              <figcaption>
+                <span>Developer profile</span><strong>Tushita Bhardwaj</strong>
+              </figcaption>
+            </figure>
+            <span class="about-float-tag tag-java">Java Developer</span>
+            <span class="about-float-tag tag-ai">AI &amp; ML</span>
+            <span class="about-float-tag tag-android">Android</span>
+            <span class="about-float-tag tag-leadership">Leadership</span>
+          </div>
+          <div class="about-story-column">
+            <span class="cinematic-kicker">Beyond the Code</span>
+            <h2 class="about-cinematic-title">
+              I turn curiosity into <em>working software.</em>
+            </h2>
+            <div class="about-story-copy">
+              <p>
+                I’m <strong>Tushita Bhardwaj</strong>, a final-year Computer
+                Science Engineering student specialising in Artificial
+                Intelligence and Machine Learning.
+              </p>
+              <p>
+                My core direction combines Java development, Android
+                applications and intelligent systems built around real-world
+                problems.
+              </p>
+            </div>
+            <div class="about-console" aria-label="Developer profile summary">
+              <div class="console-head">
+                <span></span><span></span><span></span
+                ><small>tushita.profile.json</small>
+              </div>
+              <pre><code>{
+  "focus": ["Java", "AI/ML", "Android"],
+  "status": "Final-year CSE student",
+  "mindset": "Build. Learn. Improve."
+}</code></pre>
+            </div>
+            <a
+              href="assests/resume/TushitaCV.pdf.pdf"
+              class="cinematic-resume"
+              download
+              >Download Resume <span>↗</span></a
+            >
+          </div>
+          <div class="about-scroll-cue" aria-hidden="true">
+            <span>Continue the journey</span><i></i>
+          </div>
+        </div>
+        <div class="about-heading">
+          <span class="section-label"> Beyond the Code </span>
+
+          <h2>
+            Turning ideas into
+            <span>real applications.</span>
+          </h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-description">
+            <p class="about-introduction">
+              I’m <strong>Tushita Bhardwaj</strong>, a B.Tech Computer Science
+              Engineering student specialising in Artificial Intelligence and
+              Machine Learning.
+            </p>
+
+            <p>
+              My primary expertise includes Java Development, Object-Oriented
+              Programming, Data Structures and Algorithms, and Android
+              Application Development.
+            </p>
+
+            <p>
+              I enjoy solving real-world problems using AI and software
+              development while continuously improving my technical skills.
+            </p>
+
+            <a href="assets/resume/TushitaCV.pdf" class="resume-link" download>
+              Download Resume
+              <span>↓</span>
+            </a>
+          </div>
+
+          <div class="about-cards">
+            <article class="about-card">
+              <div class="card-top">
+                <div class="card-icon">
+                  <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                </div>
+
+                <span class="card-index">01</span>
+              </div>
+
+              <h3>Education</h3>
+
+              <p>
+                B.Tech Computer Science Engineering with specialisation in AI &
+                ML.
+              </p>
+
+              <span class="card-accent"></span>
+            </article>
+
+            <article class="about-card">
+              <div class="card-top">
+                <div class="card-icon">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i>
+                </div>
+
+                <span class="card-index">02</span>
+              </div>
+
+              <h3>Programming</h3>
+
+              <p>
+                Working with Java, Python and C++ to build practical
+                applications.
+              </p>
+
+              <span class="card-accent"></span>
+            </article>
+
+            <article class="about-card">
+              <div class="card-top">
+                <div class="card-icon">
+                  <i
+                    class="fa-solid fa-mobile-screen-button"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+
+                <span class="card-index">03</span>
+              </div>
+
+              <h3>Development</h3>
+
+              <p>
+                Creating Android applications and interactive web experiences.
+              </p>
+
+              <span class="card-accent"></span>
+            </article>
+
+            <article class="about-card">
+              <div class="card-top">
+                <div class="card-icon">
+                  <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                </div>
+
+                <span class="card-index">04</span>
+              </div>
+
+              <h3>AI Projects</h3>
+
+              <p>
+                Exploring machine learning and intelligent problem-solving
+                systems.
+              </p>
+
+              <span class="card-accent"></span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EDUCATION ================= -->
+
+      <section class="education" id="education">
+        <div class="education-spiral-stage">
+          <div class="spiral-heading">
+            <span class="cinematic-kicker">Academic Journey</span>
+            <h2>Built one step<br /><em>at a time.</em></h2>
+            <p>Watch each milestone orbit through my learning journey.</p>
+          </div>
+          <div class="spiral-scene" aria-label="Education timeline">
+            <div class="spiral-core" aria-hidden="true"></div>
+            <div class="spiral-ring ring-one" aria-hidden="true"></div>
+            <div class="spiral-ring ring-two" aria-hidden="true"></div>
+            <article class="spiral-step" data-step="0">
+              <span class="spiral-number">01</span
+              ><span class="spiral-year">2020 — 2021</span>
+              <i class="fa-solid fa-school"></i>
+              <h3>Class X</h3>
+              <p>CBSE · Strong foundation in science and technology.</p>
+              <strong>93%</strong>
+            </article>
+            <article class="spiral-step" data-step="1">
+              <span class="spiral-number">02</span
+              ><span class="spiral-year">2022 — 2023</span>
+              <i class="fa-solid fa-book-open"></i>
+              <h3>Class XII — PCM</h3>
+              <p>CBSE · Mathematics, Physics and Chemistry.</p>
+              <strong>85%</strong>
+            </article>
+            <article class="spiral-step" data-step="2">
+              <span class="spiral-number">03</span
+              ><span class="spiral-year">2023 — 2027</span>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <h3>B.Tech CSE — AI &amp; ML</h3>
+              <p>DAV Institute of Engineering &amp; Technology, Jalandhar.</p>
+              <strong>Final Year</strong>
+            </article>
+          </div>
+          <div class="spiral-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="education-heading">
+          <span class="education-label"> Academic Journey </span>
+
+          <h2>
+            Education that shaped
+            <span>my foundation.</span>
+          </h2>
+        </div>
+
+        <div class="education-timeline">
+          <article class="education-item">
+            <div class="education-marker">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="education-year">2023 — 2027</div>
+
+            <div class="education-content">
+              <span class="education-status"> Currently Pursuing </span>
+
+              <h3>B.Tech CSE — AI & ML</h3>
+
+              <h4>DAV Institute of Engineering & Technology, Jalandhar</h4>
+
+              <p>
+                Pursuing Computer Science Engineering with specialisation in
+                Artificial Intelligence and Machine Learning.
+              </p>
+
+              <div class="education-tags">
+                <span>Computer Science</span>
+                <span>AI & ML</span>
+                <span>2027 Graduate</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="education-item">
+            <div class="education-marker">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <div class="education-year">2022 — 2023</div>
+
+            <div class="education-content">
+              <span class="education-status"> Senior Secondary </span>
+
+              <h3>Class XII — PCM</h3>
+
+              <h4>CBSE</h4>
+
+              <p>
+                Completed senior secondary education with a strong foundation in
+                Mathematics, Physics and Chemistry.
+              </p>
+
+              <div class="education-result">
+                <strong>85%</strong>
+                <span>Overall Score</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="education-item">
+            <div class="education-marker">
+              <i class="fa-solid fa-school"></i>
+            </div>
+
+            <div class="education-year">2020 — 2021</div>
+
+            <div class="education-content">
+              <span class="education-status"> Secondary Education </span>
+
+              <h3>Class X</h3>
+
+              <h4>CBSE</h4>
+
+              <p>
+                Completed secondary education with consistent academic
+                performance and a strong interest in science and technology.
+              </p>
+
+              <div class="education-result">
+                <strong>93%</strong>
+                <span>Overall Score</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+
+      <section class="skills" id="skills">
+        <div class="skills-heading">
+          <span class="skills-label"> Technical Toolkit </span>
+
+          <h2>
+            Skills I use to
+            <span>build and learn.</span>
+          </h2>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-introduction">
+            <p>
+              My strongest foundation is in Java and object-oriented
+              programming, supported by experience in Android development,
+              Python and introductory machine-learning projects.
+            </p>
+
+            <div class="skills-legend">
+              <div>
+                <span class="legend-dot strong"></span>
+                Strong Foundation
+              </div>
+
+              <div>
+                <span class="legend-dot intermediate"></span>
+                Intermediate
+              </div>
+
+              <div>
+                <span class="legend-dot learning"></span>
+                Currently Learning
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-cards">
+            <article class="skill-card">
+              <div class="skill-icon">
+                <i class="fa-brands fa-java"></i>
+              </div>
+
+              <div class="skill-information">
+                <div class="skill-title">
+                  <h3>Java</h3>
+                  <span>Strong</span>
+                </div>
+
+                <p>
+                  Core Java, OOP, exception handling, collections and JDBC
+                  fundamentals.
+                </p>
+
+                <div class="skill-progress">
+                  <span data-level="88"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-icon">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+
+              <div class="skill-information">
+                <div class="skill-title">
+                  <h3>OOP & DSA</h3>
+                  <span>Strong</span>
+                </div>
+
+                <p>
+                  Object-oriented principles and problem-solving with data
+                  structures.
+                </p>
+
+                <div class="skill-progress">
+                  <span data-level="84"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-icon">
+                <i class="fa-brands fa-python"></i>
+              </div>
+
+              <div class="skill-information">
+                <div class="skill-title">
+                  <h3>Python</h3>
+                  <span>Intermediate</span>
+                </div>
+
+                <p>
+                  Python basics, NumPy, Pandas, Matplotlib and ML project
+                  development.
+                </p>
+
+                <div class="skill-progress">
+                  <span data-level="72"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-icon">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+
+              <div class="skill-information">
+                <div class="skill-title">
+                  <h3>AI & Machine Learning</h3>
+                  <span>Intermediate</span>
+                </div>
+
+                <p>
+                  Classification models, data preparation, evaluation and
+                  Streamlit integration.
+                </p>
+
+                <div class="skill-progress">
+                  <span data-level="70"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-icon">
+                <i class="fa-brands fa-android"></i>
+              </div>
+
+              <div class="skill-information">
+                <div class="skill-title">
+                  <h3>Android Development</h3>
+                  <span>Learning</span>
+                </div>
+
+                <p>
+                  Android Studio, Java activities, layouts and application
+                  navigation.
+                </p>
+
+                <div class="skill-progress">
+                  <span data-level="62"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-icon">
+                <i class="fa-solid fa-database"></i>
+              </div>
+
+              <div class="skill-information">
+                <div class="skill-title">
+                  <h3>SQL & Database</h3>
+                  <span>Intermediate</span>
+                </div>
+
+                <p>
+                  Relational database concepts, SQL queries and Java database
+                  connectivity.
+                </p>
+
+                <div class="skill-progress">
+                  <span data-level="68"></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXPERIENCE ================= -->
+
+      <section class="experience" id="experience">
+        <div class="experience-heading">
+          <span class="experience-label"> Practical Experience </span>
+
+          <h2>
+            Learning beyond
+            <span>the classroom.</span>
+          </h2>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Java Training -->
+
+          <article class="experience-card">
+            <div class="experience-top">
+              <div class="experience-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+
+              <span class="experience-number"> 01 </span>
+            </div>
+
+            <div class="experience-date">June 2025 — July 2025</div>
+
+            <h3>Java Training Program</h3>
+
+            <h4>Webdox Computer Institute</h4>
+
+            <p>
+              Completed an offline Java training program focused on Core Java,
+              object-oriented programming, exception handling, file handling,
+              JDBC and project development.
+            </p>
+
+            <div class="experience-tags">
+              <span>Core Java</span>
+              <span>OOP</span>
+              <span>JDBC</span>
+              <span>Exception Handling</span>
+            </div>
+
+            <div class="experience-line"></div>
+          </article>
+
+          <!-- Digital Marketing -->
+
+          <article class="experience-card">
+            <div class="experience-top">
+              <div class="experience-icon">
+                <i class="fa-solid fa-bullhorn"></i>
+              </div>
+
+              <span class="experience-number"> 02 </span>
+            </div>
+
+            <div class="experience-date">May 2023 — June 2023</div>
+
+            <h3>Digital Marketing Intern</h3>
+
+            <h4>Branding Pioneers</h4>
+
+            <p>
+              Contributed to digital content and branding tasks, including
+              organising YouTube timestamps, content support and
+              social-media-related activities.
+            </p>
+
+            <div class="experience-tags">
+              <span>Content</span>
+              <span>Branding</span>
+              <span>YouTube</span>
+              <span>Social Media</span>
+            </div>
+
+            <div class="experience-line"></div>
+          </article>
+        </div>
+
+        <div class="experience-note">
+          <i class="fa-solid fa-arrow-trend-up"></i>
+
+          <p>
+            Currently improving my development skills and looking for
+            opportunities to contribute, learn and grow.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+
+      <section class="projects" id="projects">
+        <div class="projects-heading">
+          <span class="projects-label"> Selected Work </span>
+
+          <h2>
+            Projects built through
+            <span>learning and curiosity.</span>
+          </h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Crowd Safety Project -->
+
+          <article class="project-card featured-project">
+            <div class="project-number">01</div>
+
+            <div class="project-icon">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+
+            <div class="project-status">In Development</div>
+
+            <h3>AI Crowd Safety & Emergency Response</h3>
+
+            <p>
+              An Android application designed to support crowd density
+              monitoring, SOS alerts, volunteer assistance and emergency
+              response coordination.
+            </p>
+
+            <div class="project-features">
+              <span>
+                <i class="fa-solid fa-location-dot"></i>
+                Live Location
+              </span>
+
+              <span>
+                <i class="fa-solid fa-bell"></i>
+                SOS Alerts
+              </span>
+
+              <span>
+                <i class="fa-solid fa-user-shield"></i>
+                Verified Volunteers
+              </span>
+            </div>
+
+            <div class="project-technologies">
+              <span>Java</span>
+              <span>Android</span>
+              <span>AI</span>
+              <span>Firebase</span>
+            </div>
+
+            <div class="project-footer">
+              <span>Major Project</span>
+
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </article>
+
+          <!-- Heart Disease Project -->
+
+          <article class="project-card">
+            <div class="project-number">02</div>
+
+            <div class="project-icon">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+
+            <div class="project-status completed">Completed</div>
+
+            <h3>AI-Based Cardiovascular Disease Risk Prediction System</h3>
+
+            <p>
+              An AI-based machine-learning application that predicts
+              cardiovascular disease risk using patient health parameters. It
+              provides a personalised risk score, health recommendations and a
+              downloadable PDF report through an interactive Streamlit
+              interface.
+            </p>
+
+            <div class="project-features">
+              <span>
+                <i class="fa-solid fa-chart-line"></i>
+                Cardiovascular Risk Score
+              </span>
+
+              <span>
+                <i class="fa-solid fa-file-pdf"></i>
+                Downloadable PDF Report
+              </span>
+
+              <span>
+                <i class="fa-solid fa-lightbulb"></i>
+                Health Recommendations
+              </span>
+
+              <span>
+                <i class="fa-solid fa-desktop"></i>
+                Interactive Streamlit Interface
+              </span>
+            </div>
+            <div class="project-technologies">
+              <span>Python</span>
+              <span>Machine Learning</span>
+              <span>Random Forest</span>
+              <span>Streamlit</span>
+              <span>Pandas</span>
+              <span>ReportLab</span>
+            </div>
+
+            <div class="project-footer project-links">
+              <a
+                href="https://github.com/tushitabhardwaj/cardioai-heart-risk-predictor"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                GitHub
+              </a>
+
+              <a
+                href="https://cardioai-heart-risk-predictor-nckyb25gwhcz63hdrnmaxq.streamlit.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Streamlit App
+              </a>
+            </div>
+          </article>
+
+          <!-- Portfolio Project -->
+
+          <article class="project-card">
+            <div class="project-number">03</div>
+
+            <div class="project-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+
+            <div class="project-status active-project">Currently Building</div>
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+              A modular and responsive developer portfolio with cinematic
+              styling, interactive effects and dedicated sections for skills,
+              education and projects.
+            </p>
+
+            <div class="project-features">
+              <span>
+                <i class="fa-solid fa-mobile-screen"></i>
+                Responsive
+              </span>
+
+              <span>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Interactive
+              </span>
+
+              <span>
+                <i class="fa-solid fa-layer-group"></i>
+                Modular
+              </span>
+            </div>
+
+            <div class="project-technologies">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-footer">
+              <span>Portfolio</span>
+
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+
+      <section class="contact" id="contact">
+        <div class="contact-heading">
+          <span class="contact-label"> Let’s Connect </span>
+
+          <h2>
+            Have an opportunity?
+            <span>Let’s start a conversation.</span>
+          </h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-information">
+            <p class="contact-introduction">
+              I’m currently open to internships, entry-level opportunities and
+              meaningful collaborations where I can contribute, learn and grow
+              as a developer.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:tushitabhardwaj@gmail.com" class="contact-detail">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div>
+                  <span>Email</span>
+
+                  <strong> tushitabhardwaj@gmail.com </strong>
+                </div>
+              </a>
+
+              <div class="contact-detail">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div>
+                  <span>Location</span>
+
+                  <strong> Punjab, India </strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a
+                href="https://github.com/tushitabhardwaj"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Profile"
+              >
+                <i class="fa-brands fa-github"></i>
+                GitHub
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/tushita-bhardwaj-07430026b"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">YOUR NAME</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">YOUR EMAIL</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">SUBJECT</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Internship or collaboration"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">MESSAGE</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="6"
+                placeholder="Write your message..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="send-button">SEND MESSAGE ↗</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo"> TB<span>.</span> </a>
+
+        <p>Java Developer • AI & ML Student • Problem Solver</p>
+
+        <a href="#home" class="back-to-top">
+          Back to Top
+
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p>
+          © <span id="current-year"></span>
+          Tushita Bhardwaj. All rights reserved.
+        </p>
+
+        <p class="footer-build">
+          Designed and built with
+          <i class="fa-solid fa-code"></i>
+          using HTML, CSS & JavaScript
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/cursor-glow.js"></script>
+    <script src="js/skill-animation.js"></script>
+    <!-- <script src="js/project-effects.js"></script> -->
+    <!--<script src="js/contact.js"></script>-->
+    <script src="js/footer.js"></script>
+    <script src="js/mobile-menu.js"></script>
+    <script src="js/voice-intro.js"></script>
+    <script src="js/scroll-spy.js"></script>
+    <script src="js/cinematic-journey.js"></script>
+    <script src="js/skills-dynamic.js"></script>
+    <script src="js/experience-dynamic.js"></script>
+    <script src="js/project-carousel.js"></script>
+    <!-- <script src="js/contact-dynamic.js"></script>-->
+    <script src="js/scroll-progress.js"></script>
+    <script src="js/section-transitions.js"></script>
+
+    <script>
+      const contactForm = document.getElementById("contact-form");
+
+      contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("contact-name").value.trim();
+        const email = document.getElementById("contact-email").value.trim();
+        const subject = document.getElementById("contact-subject").value.trim();
+        const message = document.getElementById("contact-message").value.trim();
+
+        if (!name || !email || !subject || !message) {
+          alert("Please fill all the fields.");
+          return;
+        }
+
+        const body = `Name: ${name}\n` + `Email: ${email}\n\n` + `${message}`;
+
+        window.location.href = `mailto:tushitabhardwaj@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      });
+    </script>
+    <script src="js/section-rail.js"></script>
+    <script src="js/command-menu.js"></script>
+    <script src="js/performance.js"></script>
+  </body>
+</html>

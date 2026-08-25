@@ -1,0 +1,435 @@
+/* =========================================
+   EDUCATION SECTION
+========================================= */
+
+.education {
+    position: relative;
+
+    width: 100%;
+
+    padding:
+        130px
+        max(
+            32px,
+            calc((100vw - 1300px) / 2)
+        );
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(7, 6, 4, 0.98),
+            rgba(26, 18, 7, 0.94)
+        );
+}
+
+.education::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    left: -280px;
+    top: 250px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(217, 170, 78, 0.13);
+
+    filter: blur(100px);
+}
+
+
+/* Heading */
+
+.education-heading {
+    position: relative;
+
+    max-width: 950px;
+
+    margin-bottom: 90px;
+
+    z-index: 2;
+}
+
+.education-label {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 20px;
+
+    color: var(--gold-light);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.education-label::before {
+    content: "";
+
+    width: 45px;
+    height: 1px;
+
+    background: var(--gold);
+}
+
+.education-heading h2 {
+    color: var(--white);
+
+    font-family: var(--heading-font);
+
+    font-size:
+        clamp(48px, 6.5vw, 88px);
+
+    font-weight: 500;
+
+    line-height: 0.98;
+    letter-spacing: -4px;
+}
+
+.education-heading h2 span {
+    display: block;
+
+    color: var(--gold);
+
+    font-style: italic;
+}
+
+
+/* Timeline */
+
+.education-timeline {
+    position: relative;
+
+    max-width: 1050px;
+
+    margin-left: auto;
+}
+
+.education-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    width: 1px;
+
+    left: 25px;
+    top: 25px;
+    bottom: 25px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            var(--gold),
+            rgba(217, 170, 78, 0.12)
+        );
+}
+
+.education-item {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        52px 150px 1fr;
+
+    gap: 25px;
+
+    padding-bottom: 55px;
+}
+
+.education-item:last-child {
+    padding-bottom: 0;
+}
+
+
+/* Timeline icon */
+
+.education-marker {
+    position: relative;
+
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--gold-light);
+
+    background: #171006;
+
+    border:
+        1px solid
+        rgba(217, 170, 78, 0.45);
+
+    font-size: 16px;
+
+    z-index: 2;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* Year */
+
+.education-year {
+    padding-top: 16px;
+
+    color: var(--gold);
+
+    font-family: var(--heading-font);
+    font-size: 17px;
+    font-style: italic;
+}
+
+
+/* Content card */
+
+.education-content {
+    position: relative;
+
+    padding: 29px 32px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(50, 36, 14, 0.64),
+            rgba(15, 12, 7, 0.82)
+        );
+
+    border:
+        1px solid
+        rgba(217, 170, 78, 0.18);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.education-status {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: var(--gold);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.education-content h3 {
+    color: var(--white);
+
+    font-family: var(--heading-font);
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.education-content h4 {
+    margin-top: 8px;
+
+    color: var(--gold-light);
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.education-content p {
+    max-width: 680px;
+
+    margin-top: 16px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+
+/* Tags */
+
+.education-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 20px;
+}
+
+.education-tags span {
+    padding: 6px 10px;
+
+    color: var(--gold-light);
+
+    background:
+        rgba(217, 170, 78, 0.08);
+
+    border:
+        1px solid
+        rgba(217, 170, 78, 0.2);
+
+    font-size: 8px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+/* Result */
+
+.education-result {
+    position: absolute;
+
+    right: 30px;
+    top: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: right;
+}
+
+.education-result strong {
+    color: var(--gold-light);
+
+    font-family: var(--heading-font);
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.education-result span {
+    color: var(--muted);
+
+    font-size: 7px;
+    font-weight: 600;
+
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+
+/* Hover */
+
+.education-item:hover .education-marker {
+    color: var(--black);
+
+    background: var(--gold-light);
+
+    transform: rotate(-5deg) scale(1.08);
+}
+
+.education-item:hover .education-content {
+    transform: translateX(8px);
+
+    border-color:
+        rgba(217, 170, 78, 0.5);
+
+    box-shadow:
+        0 25px 60px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* Correct the Education staircase layout */
+
+.education-timeline::after {
+    display: none !important;
+}
+
+.education-item.stair-ready.stair-visible {
+    opacity: 1 !important;
+
+    filter: blur(0) !important;
+
+    transform:
+        translate3d(0, 0, 0)
+        rotateX(0)
+        rotateY(0)
+        rotateZ(0) !important;
+}
+
+/* Final curved-stair positions */
+
+.education-item:nth-child(1).stair-ready.stair-visible {
+    transform:
+        translate3d(-70px, 0, 0)
+        rotateY(2deg) !important;
+}
+
+.education-item:nth-child(2).stair-ready.stair-visible {
+    transform:
+        translate3d(90px, 0, 0)
+        rotateY(-2deg) !important;
+}
+
+.education-item:nth-child(3).stair-ready.stair-visible {
+    transform:
+        translate3d(-20px, 0, 0)
+        rotateY(2deg) !important;
+}
+
+.education-content {
+    transform: none;
+}
+
+.education-content:hover {
+    transform: translateY(-7px) !important;
+
+    border-color:
+        rgba(217, 170, 78, 0.55);
+}
+
+@media (max-width: 768px) {
+
+    .education-item:nth-child(1).stair-ready.stair-visible,
+    .education-item:nth-child(2).stair-ready.stair-visible,
+    .education-item:nth-child(3).stair-ready.stair-visible {
+        transform: none !important;
+    }
+}
+
+/* Stable centred Education cards */
+
+.education-item:nth-child(1).stair-ready.stair-visible,
+.education-item:nth-child(2).stair-ready.stair-visible,
+.education-item:nth-child(3).stair-ready.stair-visible {
+    transform: none !important;
+}
+
+.education-content,
+.education-content:hover {
+    transform: none !important;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+.education-content:hover {
+    border-color:
+        rgba(217, 170, 78, 0.55);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.3),
+        0 0 20px rgba(217, 170, 78, 0.1);
+}

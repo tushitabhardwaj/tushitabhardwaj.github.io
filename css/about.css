@@ -1,0 +1,439 @@
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+    position: relative;
+
+    width: 100%;
+
+    padding:
+        130px
+        max(
+            32px,
+            calc((100vw - 1300px) / 2)
+        );
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(22, 16, 7, 0.96),
+            rgba(8, 7, 5, 0.98)
+        );
+
+    border-top:
+        1px solid
+        rgba(217, 170, 78, 0.13);
+}
+
+
+/* Golden section light */
+
+.about::before {
+    content: "";
+
+    position: absolute;
+
+    width: 430px;
+    height: 430px;
+
+    right: -180px;
+    top: 50px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(217, 170, 78, 0.13);
+
+    filter: blur(90px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.about-heading {
+    position: relative;
+
+    max-width: 900px;
+
+    margin-bottom: 85px;
+
+    z-index: 2;
+}
+
+.section-label {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 20px;
+
+    color: var(--gold-light);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.section-label::before {
+    content: "";
+
+    width: 45px;
+    height: 1px;
+
+    background: var(--gold);
+}
+
+.about-heading h2 {
+    color: var(--white);
+
+    font-family: var(--heading-font);
+
+    font-size:
+        clamp(48px, 6.5vw, 90px);
+
+    font-weight: 500;
+
+    line-height: 0.98;
+    letter-spacing: -4px;
+}
+
+.about-heading h2 span {
+    display: block;
+
+    color: var(--gold);
+
+    font-style: italic;
+}
+
+
+/* =========================================
+   ABOUT LAYOUT
+========================================= */
+
+.about-layout {
+    position: relative;
+
+    display: grid;
+    grid-template-columns:
+        0.82fr 1.18fr;
+
+    gap: 90px;
+
+    align-items: start;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.about-description {
+    padding-top: 10px;
+}
+
+.about-description p {
+    margin-bottom: 20px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.about-description .about-introduction {
+    color: var(--text);
+
+    font-size: 17px;
+}
+
+.about-description strong {
+    color: var(--gold-light);
+
+    font-weight: 500;
+}
+
+.resume-link {
+    display: inline-block;
+
+    margin-top: 18px;
+    padding-bottom: 8px;
+
+    color: var(--gold-light);
+
+    border-bottom:
+        1px solid var(--gold);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.resume-link span {
+    margin-left: 10px;
+}
+
+
+/* =========================================
+   ABOUT CARDS
+========================================= */
+
+.about-cards {
+    display: grid;
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+/* =========================================
+   PREMIUM ABOUT CARDS
+========================================= */
+
+.about-card {
+    position: relative;
+
+    min-height: 245px;
+
+    padding: 27px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(58, 42, 17, 0.72),
+            rgba(16, 13, 8, 0.84)
+        );
+
+    border:
+        1px solid
+        rgba(217, 170, 78, 0.2);
+
+    border-radius: 3px;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(255, 223, 151, 0.07);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* Background decoration */
+
+.about-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 145px;
+    height: 145px;
+
+    right: -80px;
+    top: -80px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(217, 170, 78, 0.11);
+
+    filter: blur(4px);
+
+    transition:
+        transform 0.5s ease;
+}
+
+
+/* Icon and number row */
+
+.card-top {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 31px;
+
+    z-index: 2;
+}
+
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--gold-light);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(217, 170, 78, 0.2),
+            rgba(217, 170, 78, 0.06)
+        );
+
+    border:
+        1px solid
+        rgba(217, 170, 78, 0.34);
+
+    font-size: 18px;
+
+    transform: rotate(-3deg);
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease;
+}
+
+
+.card-index {
+    color:
+        rgba(241, 213, 138, 0.42);
+
+    font-family: var(--heading-font);
+    font-size: 21px;
+    font-style: italic;
+}
+
+
+.about-card h3 {
+    position: relative;
+
+    margin-bottom: 13px;
+
+    color: var(--white);
+
+    font-family: var(--heading-font);
+    font-size: 27px;
+    font-weight: 500;
+
+    z-index: 2;
+}
+
+
+.about-card p {
+    position: relative;
+
+    max-width: 260px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.75;
+
+    z-index: 2;
+}
+
+
+/* Bottom golden accent */
+
+.card-accent {
+    position: absolute;
+
+    width: 42px;
+    height: 2px;
+
+    left: 27px;
+    bottom: 22px;
+
+    background: var(--gold);
+
+    transition:
+        width 0.35s ease;
+}
+
+
+/* Hover effects */
+
+.about-card:hover {
+    transform:
+        translateY(-8px);
+
+    border-color:
+        rgba(217, 170, 78, 0.56);
+
+    box-shadow:
+        0 25px 60px
+        rgba(0, 0, 0, 0.3);
+}
+
+
+.about-card:hover::before {
+    transform:
+        scale(1.55);
+}
+
+
+.about-card:hover .card-icon {
+    color: var(--black);
+
+    background:
+        var(--gold-light);
+
+    transform:
+        rotate(0deg) scale(1.08);
+}
+
+
+.about-card:hover .card-accent {
+    width: 90px;
+}
+
+
+
+
+
+.about-card:hover {
+    transform: translateY(-8px);
+
+    border-color:
+        rgba(217, 170, 78, 0.55);
+
+    box-shadow:
+        0 25px 55px
+        rgba(0, 0, 0, 0.28);
+}
+
+.about-card:hover::after {
+    transform: scale(1.7);
+}
+
+
+
+.about-card h3 {
+    margin-bottom: 13px;
+
+    color: var(--white);
+
+    font-family: var(--heading-font);
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.about-card p {
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.7;
+}

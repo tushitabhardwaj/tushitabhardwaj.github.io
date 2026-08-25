@@ -1,0 +1,263 @@
+/* =========================================
+   DYNAMIC PORTFOLIO RESPONSIVE FIXES
+========================================= */
+
+/* Tablet */
+
+@media (max-width: 1050px) {
+
+    .profile-frame {
+        width: 360px;
+        height: 360px;
+    }
+
+    .technology-orbit {
+        width: 490px;
+        height: 490px;
+    }
+
+    .about-cinematic-stage {
+        gap: 45px;
+    }
+
+    .skill-cards {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .project-card {
+        width: 75vw;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 74px;
+    }
+
+    section {
+        scroll-margin-top: 74px;
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-visual {
+        min-height: 520px;
+    }
+
+    .profile-frame {
+        width: 310px;
+        height: 310px;
+    }
+
+    .technology-orbit {
+        width: 410px;
+        height: 410px;
+    }
+
+    .technology-tag {
+        font-size: 7px;
+        padding: 7px 9px;
+    }
+
+    /* About */
+
+    .about-cinematic-stage {
+        grid-template-columns: 1fr;
+
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .about-portrait-column {
+        min-height: 570px;
+    }
+
+    .about-story-copy {
+        grid-template-columns: 1fr;
+    }
+
+    /* Education */
+
+    .education,
+    .education-spiral-stage {
+        height: 780px !important;
+        min-height: 780px !important;
+    }
+
+    .spiral-heading {
+        width: 100%;
+
+        padding:
+            85px
+            24px
+            0 !important;
+    }
+
+    .spiral-heading h2 {
+        font-size: 48px;
+    }
+
+    .spiral-scene {
+        padding-top: 230px;
+    }
+
+    .spiral-step {
+        width: min(330px, 78vw);
+        min-height: 215px;
+    }
+
+    /* Hanging Skills */
+
+    .skill-cards {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        column-gap: 14px;
+        row-gap: 95px;
+    }
+
+    .skill-cards::before {
+        display: none;
+    }
+
+    .skill-card {
+        min-height: 250px;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .skill-information p {
+        min-height: 82px;
+    }
+
+    /* Experience */
+
+    .experience-grid::before {
+        left: 20px;
+    }
+
+    .experience-card {
+        width: calc(100% - 55px);
+
+        margin-left: 55px !important;
+        margin-right: 0 !important;
+    }
+
+    /* Projects */
+
+    .projects-grid {
+        height: 760px;
+    }
+
+    .project-card {
+        width: 86vw;
+        min-height: 630px;
+    }
+
+    /* Contact */
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+
+        gap: 55px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Small phones */
+
+@media (max-width: 480px) {
+
+    .profile-frame {
+        width: 270px;
+        height: 270px;
+    }
+
+    .technology-orbit {
+        width: 350px;
+        height: 350px;
+    }
+
+    .about-cinematic-title,
+    .skills-heading h2,
+    .experience-heading h2,
+    .projects-heading h2,
+    .contact-heading h2 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .skill-cards {
+        grid-template-columns: 1fr;
+
+        row-gap: 85px;
+    }
+
+    .skill-card {
+        min-height: 220px;
+    }
+
+    .project-card {
+        width: 90vw;
+
+        padding: 25px;
+
+        min-height: 650px;
+    }
+
+    .contact-form {
+        padding: 24px 18px;
+    }
+}
+
+/* Reduce heavy effects on touch devices */
+
+@media (hover: none) {
+
+    .cursor-glow {
+        display: none !important;
+    }
+
+    .skill-card,
+    .experience-card,
+    .project-card {
+        backdrop-filter: none;
+    }
+
+    .skill-card:hover,
+    .experience-card:hover,
+    .project-card:hover {
+        transform: none !important;
+    }
+}
+
+/* Accessibility and low-motion preference */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration:
+            0.01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            0.01ms !important;
+    }
+}

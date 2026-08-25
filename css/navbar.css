@@ -1,0 +1,192 @@
+.header {
+    position: fixed;
+
+    width: 100%;
+    height: 86px;
+
+    left: 0;
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(7, 6, 4, 0.62);
+    backdrop-filter: blur(18px);
+}
+
+.navbar {
+    width: min(1300px, calc(100% - 64px));
+    height: 100%;
+
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 180px 1fr 160px;
+
+    align-items: center;
+}
+
+.logo {
+    color: var(--white);
+
+    font-family: var(--heading-font);
+    font-size: 30px;
+    font-weight: 600;
+
+    letter-spacing: -2px;
+}
+
+.logo span {
+    margin-left: 2px;
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.nav-links a {
+    position: relative;
+
+    padding: 12px 0;
+
+    color: var(--muted);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+
+    transition: color 0.25s ease;
+}
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+    height: 1px;
+
+    left: 50%;
+    bottom: 4px;
+
+    background: var(--gold);
+
+    transform: translateX(-50%);
+
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--gold-light);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.connect-link {
+    position: relative;
+    justify-self: end;
+
+    padding: 12px 0;
+
+    color: var(--gold-light);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.connect-link::after {
+    content: "";
+
+    position: absolute;
+
+    width: 100%;
+    height: 1px;
+
+    left: 0;
+    bottom: 6px;
+
+    background: var(--gold);
+}
+
+.nav-links a.active {
+    color: var(--gold-light);
+    text-shadow:
+        0 0 8px rgba(231, 185, 79, 0.75),
+        0 0 18px rgba(217, 170, 78, 0.35);
+}
+
+.nav-links a.active::after {
+    width: 100%;
+    height: 2px;
+    box-shadow:
+        0 0 8px var(--gold),
+        0 0 16px rgba(217, 170, 78, 0.65);
+}
+
+/* Golden page progress indicator */
+
+.scroll-progress {
+    position: fixed;
+
+    width: 100%;
+    height: 2px;
+
+    left: 0;
+    top: 86px;
+
+    z-index: 10001;
+
+    overflow: hidden;
+
+    background:
+        rgba(217, 170, 78, 0.08);
+
+    pointer-events: none;
+}
+
+.scroll-progress-bar {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--gold-dark),
+            var(--gold-light),
+            #fff0b0
+        );
+
+    box-shadow:
+        0 0 12px
+        rgba(241, 213, 138, 0.8);
+
+    transform:
+        scaleX(0);
+
+    transform-origin:
+        left center;
+
+    will-change: transform;
+}
+
+@media (max-width: 768px) {
+
+    .scroll-progress {
+        top: 72px;
+    }
+}

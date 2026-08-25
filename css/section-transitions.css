@@ -1,0 +1,86 @@
+/* Cinematic section heading transitions */
+
+.heading-reveal {
+    opacity: 0;
+}
+
+.heading-reveal > span,
+.heading-reveal > h2,
+.heading-reveal > p {
+    opacity: 0;
+
+    filter: blur(8px);
+
+    transform:
+        translate3d(0, 65px, -80px)
+        rotateX(12deg);
+}
+
+.heading-reveal.heading-visible {
+    opacity: 1;
+}
+
+.heading-reveal.heading-visible > span {
+    animation:
+        headingLayerReveal
+        0.9s
+        cubic-bezier(0.16, 1, 0.3, 1)
+        forwards;
+}
+
+.heading-reveal.heading-visible > h2 {
+    animation:
+        headingLayerReveal
+        1.15s
+        cubic-bezier(0.16, 1, 0.3, 1)
+        0.14s
+        forwards;
+}
+
+.heading-reveal.heading-visible > p {
+    animation:
+        headingLayerReveal
+        1s
+        cubic-bezier(0.16, 1, 0.3, 1)
+        0.32s
+        forwards;
+}
+
+@keyframes headingLayerReveal {
+
+    from {
+        opacity: 0;
+
+        filter: blur(8px);
+
+        transform:
+            translate3d(0, 65px, -80px)
+            rotateX(12deg);
+    }
+
+    to {
+        opacity: 1;
+
+        filter: blur(0);
+
+        transform:
+            translate3d(0, 0, 0)
+            rotateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .heading-reveal,
+    .heading-reveal > span,
+    .heading-reveal > h2,
+    .heading-reveal > p {
+        opacity: 1;
+
+        filter: none;
+
+        transform: none;
+
+        animation: none !important;
+    }
+}

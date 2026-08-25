@@ -1,0 +1,46 @@
+/* Pause animations inside sections that are outside the viewport */
+
+.performance-paused *,
+.performance-paused::before,
+.performance-paused::after {
+    animation-play-state: paused !important;
+}
+
+/* Browser rendering optimization */
+
+.about,
+.skills,
+.experience,
+.projects,
+.contact {
+    content-visibility: auto;
+    contain-intrinsic-size: 900px;
+}
+
+/* Reduce expensive effects on smaller devices */
+
+@media (max-width: 900px) {
+    .project-card,
+    .skill-card,
+    .experience-card,
+    .contact-form {
+        backdrop-filter: none !important;
+    }
+
+    .cursor-glow {
+        filter: blur(8px);
+    }
+}
+
+/* Accessibility and low-performance devices */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
